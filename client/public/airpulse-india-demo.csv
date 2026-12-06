@@ -1,0 +1,241 @@
+year,month,city,state,season,aqi,bucket,pm25,pm10,no2,dominant
+2022,Jan,Delhi,NCR,Winter,345,Very Poor,91,54,29,PM2.5
+2022,Feb,Delhi,NCR,Winter,340,Very Poor,91,54,31,PM2.5
+2022,Mar,Delhi,NCR,Summer,284,Poor,78,62,33,PM2.5
+2022,Apr,Delhi,NCR,Summer,291,Poor,78,62,27,PM2.5
+2022,May,Delhi,NCR,Summer,300,Poor,78,62,29,PM2.5
+2022,Jun,Delhi,NCR,Monsoon,250,Poor,78,54,31,PM2.5
+2022,Jul,Delhi,NCR,Monsoon,248,Poor,78,54,33,PM2.5
+2022,Aug,Delhi,NCR,Monsoon,240,Poor,78,54,27,PM2.5
+2022,Sep,Delhi,NCR,Autumn,305,Very Poor,78,54,29,PM2.5
+2022,Oct,Delhi,NCR,Autumn,300,Poor,78,54,31,PM2.5
+2022,Nov,Delhi,NCR,Autumn,302,Very Poor,78,54,33,PM2.5
+2022,Dec,Delhi,NCR,Winter,349,Very Poor,91,54,27,PM2.5
+2022,Jan,Mumbai,Maharashtra,Winter,217,Poor,61,63,23,PM10
+2022,Feb,Mumbai,Maharashtra,Winter,212,Poor,61,63,25,PM10
+2022,Mar,Mumbai,Maharashtra,Summer,156,Moderate,48,71,27,PM10
+2022,Apr,Mumbai,Maharashtra,Summer,163,Moderate,48,71,21,PM10
+2022,May,Mumbai,Maharashtra,Summer,172,Moderate,48,71,23,PM10
+2022,Jun,Mumbai,Maharashtra,Monsoon,122,Moderate,48,63,25,PM10
+2022,Jul,Mumbai,Maharashtra,Monsoon,120,Moderate,48,63,27,PM10
+2022,Aug,Mumbai,Maharashtra,Monsoon,112,Moderate,48,63,21,PM10
+2022,Sep,Mumbai,Maharashtra,Autumn,177,Moderate,48,63,23,PM10
+2022,Oct,Mumbai,Maharashtra,Autumn,172,Moderate,48,63,25,PM10
+2022,Nov,Mumbai,Maharashtra,Autumn,174,Moderate,48,63,27,PM10
+2022,Dec,Mumbai,Maharashtra,Winter,221,Poor,61,63,21,PM10
+2022,Jan,Bengaluru,Karnataka,Winter,173,Moderate,49,45,28,PM10
+2022,Feb,Bengaluru,Karnataka,Winter,168,Moderate,49,45,30,PM10
+2022,Mar,Bengaluru,Karnataka,Summer,112,Moderate,36,53,32,PM10
+2022,Apr,Bengaluru,Karnataka,Summer,119,Moderate,36,53,26,PM10
+2022,May,Bengaluru,Karnataka,Summer,128,Moderate,36,53,28,PM10
+2022,Jun,Bengaluru,Karnataka,Monsoon,78,Satisfactory,36,45,30,PM10
+2022,Jul,Bengaluru,Karnataka,Monsoon,76,Satisfactory,36,45,32,PM10
+2022,Aug,Bengaluru,Karnataka,Monsoon,68,Satisfactory,36,45,26,PM10
+2022,Sep,Bengaluru,Karnataka,Autumn,133,Moderate,36,45,28,PM10
+2022,Oct,Bengaluru,Karnataka,Autumn,128,Moderate,36,45,30,PM10
+2022,Nov,Bengaluru,Karnataka,Autumn,130,Moderate,36,45,32,PM10
+2022,Dec,Bengaluru,Karnataka,Winter,177,Moderate,49,45,26,PM10
+2022,Jan,Kolkata,West Bengal,Winter,261,Poor,71,52,31,PM2.5
+2022,Feb,Kolkata,West Bengal,Winter,256,Poor,71,52,33,PM2.5
+2022,Mar,Kolkata,West Bengal,Summer,200,Moderate,58,60,35,PM2.5
+2022,Apr,Kolkata,West Bengal,Summer,207,Poor,58,60,29,PM2.5
+2022,May,Kolkata,West Bengal,Summer,216,Poor,58,60,31,PM2.5
+2022,Jun,Kolkata,West Bengal,Monsoon,166,Moderate,58,52,33,PM2.5
+2022,Jul,Kolkata,West Bengal,Monsoon,164,Moderate,58,52,35,PM2.5
+2022,Aug,Kolkata,West Bengal,Monsoon,156,Moderate,58,52,29,PM2.5
+2022,Sep,Kolkata,West Bengal,Autumn,221,Poor,58,52,31,PM2.5
+2022,Oct,Kolkata,West Bengal,Autumn,216,Poor,58,52,33,PM2.5
+2022,Nov,Kolkata,West Bengal,Autumn,218,Poor,58,52,35,PM2.5
+2022,Dec,Kolkata,West Bengal,Winter,265,Poor,71,52,29,PM2.5
+2022,Jan,Lucknow,Uttar Pradesh,Winter,307,Very Poor,84,50,26,PM2.5
+2022,Feb,Lucknow,Uttar Pradesh,Winter,302,Very Poor,84,50,28,PM2.5
+2022,Mar,Lucknow,Uttar Pradesh,Summer,246,Poor,71,58,30,PM2.5
+2022,Apr,Lucknow,Uttar Pradesh,Summer,253,Poor,71,58,24,PM2.5
+2022,May,Lucknow,Uttar Pradesh,Summer,262,Poor,71,58,26,PM2.5
+2022,Jun,Lucknow,Uttar Pradesh,Monsoon,212,Poor,71,50,28,PM2.5
+2022,Jul,Lucknow,Uttar Pradesh,Monsoon,210,Poor,71,50,30,PM2.5
+2022,Aug,Lucknow,Uttar Pradesh,Monsoon,202,Poor,71,50,24,PM2.5
+2022,Sep,Lucknow,Uttar Pradesh,Autumn,267,Poor,71,50,26,PM2.5
+2022,Oct,Lucknow,Uttar Pradesh,Autumn,262,Poor,71,50,28,PM2.5
+2022,Nov,Lucknow,Uttar Pradesh,Autumn,264,Poor,71,50,30,PM2.5
+2022,Dec,Lucknow,Uttar Pradesh,Winter,311,Very Poor,84,50,24,PM2.5
+2023,Jan,Delhi,NCR,Winter,332,Very Poor,91,54,29,PM2.5
+2023,Feb,Delhi,NCR,Winter,333,Very Poor,91,54,31,PM2.5
+2023,Mar,Delhi,NCR,Summer,283,Poor,78,62,33,PM2.5
+2023,Apr,Delhi,NCR,Summer,292,Poor,78,62,27,PM2.5
+2023,May,Delhi,NCR,Summer,298,Poor,78,62,29,PM2.5
+2023,Jun,Delhi,NCR,Monsoon,240,Poor,78,54,31,PM2.5
+2023,Jul,Delhi,NCR,Monsoon,232,Poor,78,54,33,PM2.5
+2023,Aug,Delhi,NCR,Monsoon,223,Poor,78,54,27,PM2.5
+2023,Sep,Delhi,NCR,Autumn,292,Poor,78,54,29,PM2.5
+2023,Oct,Delhi,NCR,Autumn,294,Poor,78,54,31,PM2.5
+2023,Nov,Delhi,NCR,Autumn,302,Very Poor,78,54,33,PM2.5
+2023,Dec,Delhi,NCR,Winter,350,Very Poor,91,54,27,PM2.5
+2023,Jan,Mumbai,Maharashtra,Winter,209,Poor,61,63,23,PM10
+2023,Feb,Mumbai,Maharashtra,Winter,210,Poor,61,63,25,PM10
+2023,Mar,Mumbai,Maharashtra,Summer,160,Moderate,48,71,27,PM10
+2023,Apr,Mumbai,Maharashtra,Summer,169,Moderate,48,71,21,PM10
+2023,May,Mumbai,Maharashtra,Summer,175,Moderate,48,71,23,PM10
+2023,Jun,Mumbai,Maharashtra,Monsoon,117,Moderate,48,63,25,PM10
+2023,Jul,Mumbai,Maharashtra,Monsoon,109,Moderate,48,63,27,PM10
+2023,Aug,Mumbai,Maharashtra,Monsoon,100,Satisfactory,48,63,21,PM10
+2023,Sep,Mumbai,Maharashtra,Autumn,169,Moderate,48,63,23,PM10
+2023,Oct,Mumbai,Maharashtra,Autumn,171,Moderate,48,63,25,PM10
+2023,Nov,Mumbai,Maharashtra,Autumn,179,Moderate,48,63,27,PM10
+2023,Dec,Mumbai,Maharashtra,Winter,227,Poor,61,63,21,PM10
+2023,Jan,Bengaluru,Karnataka,Winter,165,Moderate,49,45,28,PM10
+2023,Feb,Bengaluru,Karnataka,Winter,166,Moderate,49,45,30,PM10
+2023,Mar,Bengaluru,Karnataka,Summer,116,Moderate,36,53,32,PM10
+2023,Apr,Bengaluru,Karnataka,Summer,125,Moderate,36,53,26,PM10
+2023,May,Bengaluru,Karnataka,Summer,131,Moderate,36,53,28,PM10
+2023,Jun,Bengaluru,Karnataka,Monsoon,73,Satisfactory,36,45,30,PM10
+2023,Jul,Bengaluru,Karnataka,Monsoon,65,Satisfactory,36,45,32,PM10
+2023,Aug,Bengaluru,Karnataka,Monsoon,56,Satisfactory,36,45,26,PM10
+2023,Sep,Bengaluru,Karnataka,Autumn,125,Moderate,36,45,28,PM10
+2023,Oct,Bengaluru,Karnataka,Autumn,127,Moderate,36,45,30,PM10
+2023,Nov,Bengaluru,Karnataka,Autumn,135,Moderate,36,45,32,PM10
+2023,Dec,Bengaluru,Karnataka,Winter,183,Moderate,49,45,26,PM10
+2023,Jan,Kolkata,West Bengal,Winter,253,Poor,71,52,31,PM2.5
+2023,Feb,Kolkata,West Bengal,Winter,254,Poor,71,52,33,PM2.5
+2023,Mar,Kolkata,West Bengal,Summer,204,Poor,58,60,35,PM2.5
+2023,Apr,Kolkata,West Bengal,Summer,213,Poor,58,60,29,PM2.5
+2023,May,Kolkata,West Bengal,Summer,219,Poor,58,60,31,PM2.5
+2023,Jun,Kolkata,West Bengal,Monsoon,161,Moderate,58,52,33,PM2.5
+2023,Jul,Kolkata,West Bengal,Monsoon,153,Moderate,58,52,35,PM2.5
+2023,Aug,Kolkata,West Bengal,Monsoon,144,Moderate,58,52,29,PM2.5
+2023,Sep,Kolkata,West Bengal,Autumn,213,Poor,58,52,31,PM2.5
+2023,Oct,Kolkata,West Bengal,Autumn,215,Poor,58,52,33,PM2.5
+2023,Nov,Kolkata,West Bengal,Autumn,223,Poor,58,52,35,PM2.5
+2023,Dec,Kolkata,West Bengal,Winter,271,Poor,71,52,29,PM2.5
+2023,Jan,Lucknow,Uttar Pradesh,Winter,299,Poor,84,50,26,PM2.5
+2023,Feb,Lucknow,Uttar Pradesh,Winter,300,Poor,84,50,28,PM2.5
+2023,Mar,Lucknow,Uttar Pradesh,Summer,250,Poor,71,58,30,PM2.5
+2023,Apr,Lucknow,Uttar Pradesh,Summer,259,Poor,71,58,24,PM2.5
+2023,May,Lucknow,Uttar Pradesh,Summer,265,Poor,71,58,26,PM2.5
+2023,Jun,Lucknow,Uttar Pradesh,Monsoon,207,Poor,71,50,28,PM2.5
+2023,Jul,Lucknow,Uttar Pradesh,Monsoon,199,Moderate,71,50,30,PM2.5
+2023,Aug,Lucknow,Uttar Pradesh,Monsoon,190,Moderate,71,50,24,PM2.5
+2023,Sep,Lucknow,Uttar Pradesh,Autumn,259,Poor,71,50,26,PM2.5
+2023,Oct,Lucknow,Uttar Pradesh,Autumn,261,Poor,71,50,28,PM2.5
+2023,Nov,Lucknow,Uttar Pradesh,Autumn,269,Poor,71,50,30,PM2.5
+2023,Dec,Lucknow,Uttar Pradesh,Winter,317,Very Poor,84,50,24,PM2.5
+2024,Jan,Delhi,NCR,Winter,325,Very Poor,91,54,29,PM2.5
+2024,Feb,Delhi,NCR,Winter,332,Very Poor,91,54,31,PM2.5
+2024,Mar,Delhi,NCR,Summer,284,Poor,78,62,33,PM2.5
+2024,Apr,Delhi,NCR,Summer,290,Poor,78,62,27,PM2.5
+2024,May,Delhi,NCR,Summer,288,Poor,78,62,29,PM2.5
+2024,Jun,Delhi,NCR,Monsoon,224,Poor,78,54,31,PM2.5
+2024,Jul,Delhi,NCR,Monsoon,215,Poor,78,54,33,PM2.5
+2024,Aug,Delhi,NCR,Monsoon,210,Poor,78,54,27,PM2.5
+2024,Sep,Delhi,NCR,Autumn,286,Poor,78,54,29,PM2.5
+2024,Oct,Delhi,NCR,Autumn,294,Poor,78,54,31,PM2.5
+2024,Nov,Delhi,NCR,Autumn,303,Very Poor,78,54,33,PM2.5
+2024,Dec,Delhi,NCR,Winter,347,Very Poor,91,54,27,PM2.5
+2024,Jan,Mumbai,Maharashtra,Winter,207,Poor,61,63,23,PM10
+2024,Feb,Mumbai,Maharashtra,Winter,214,Poor,61,63,25,PM10
+2024,Mar,Mumbai,Maharashtra,Summer,166,Moderate,48,71,27,PM10
+2024,Apr,Mumbai,Maharashtra,Summer,172,Moderate,48,71,21,PM10
+2024,May,Mumbai,Maharashtra,Summer,170,Moderate,48,71,23,PM10
+2024,Jun,Mumbai,Maharashtra,Monsoon,106,Moderate,48,63,25,PM10
+2024,Jul,Mumbai,Maharashtra,Monsoon,97,Satisfactory,48,63,27,PM10
+2024,Aug,Mumbai,Maharashtra,Monsoon,92,Satisfactory,48,63,21,PM10
+2024,Sep,Mumbai,Maharashtra,Autumn,168,Moderate,48,63,23,PM10
+2024,Oct,Mumbai,Maharashtra,Autumn,176,Moderate,48,63,25,PM10
+2024,Nov,Mumbai,Maharashtra,Autumn,185,Moderate,48,63,27,PM10
+2024,Dec,Mumbai,Maharashtra,Winter,229,Poor,61,63,21,PM10
+2024,Jan,Bengaluru,Karnataka,Winter,163,Moderate,49,45,28,PM10
+2024,Feb,Bengaluru,Karnataka,Winter,170,Moderate,49,45,30,PM10
+2024,Mar,Bengaluru,Karnataka,Summer,122,Moderate,36,53,32,PM10
+2024,Apr,Bengaluru,Karnataka,Summer,128,Moderate,36,53,26,PM10
+2024,May,Bengaluru,Karnataka,Summer,126,Moderate,36,53,28,PM10
+2024,Jun,Bengaluru,Karnataka,Monsoon,62,Satisfactory,36,45,30,PM10
+2024,Jul,Bengaluru,Karnataka,Monsoon,53,Satisfactory,36,45,32,PM10
+2024,Aug,Bengaluru,Karnataka,Monsoon,48,Good,36,45,26,PM10
+2024,Sep,Bengaluru,Karnataka,Autumn,124,Moderate,36,45,28,PM10
+2024,Oct,Bengaluru,Karnataka,Autumn,132,Moderate,36,45,30,PM10
+2024,Nov,Bengaluru,Karnataka,Autumn,141,Moderate,36,45,32,PM10
+2024,Dec,Bengaluru,Karnataka,Winter,185,Moderate,49,45,26,PM10
+2024,Jan,Kolkata,West Bengal,Winter,251,Poor,71,52,31,PM2.5
+2024,Feb,Kolkata,West Bengal,Winter,258,Poor,71,52,33,PM2.5
+2024,Mar,Kolkata,West Bengal,Summer,210,Poor,58,60,35,PM2.5
+2024,Apr,Kolkata,West Bengal,Summer,216,Poor,58,60,29,PM2.5
+2024,May,Kolkata,West Bengal,Summer,214,Poor,58,60,31,PM2.5
+2024,Jun,Kolkata,West Bengal,Monsoon,150,Moderate,58,52,33,PM2.5
+2024,Jul,Kolkata,West Bengal,Monsoon,141,Moderate,58,52,35,PM2.5
+2024,Aug,Kolkata,West Bengal,Monsoon,136,Moderate,58,52,29,PM2.5
+2024,Sep,Kolkata,West Bengal,Autumn,212,Poor,58,52,31,PM2.5
+2024,Oct,Kolkata,West Bengal,Autumn,220,Poor,58,52,33,PM2.5
+2024,Nov,Kolkata,West Bengal,Autumn,229,Poor,58,52,35,PM2.5
+2024,Dec,Kolkata,West Bengal,Winter,273,Poor,71,52,29,PM2.5
+2024,Jan,Lucknow,Uttar Pradesh,Winter,297,Poor,84,50,26,PM2.5
+2024,Feb,Lucknow,Uttar Pradesh,Winter,304,Very Poor,84,50,28,PM2.5
+2024,Mar,Lucknow,Uttar Pradesh,Summer,256,Poor,71,58,30,PM2.5
+2024,Apr,Lucknow,Uttar Pradesh,Summer,262,Poor,71,58,24,PM2.5
+2024,May,Lucknow,Uttar Pradesh,Summer,260,Poor,71,58,26,PM2.5
+2024,Jun,Lucknow,Uttar Pradesh,Monsoon,196,Moderate,71,50,28,PM2.5
+2024,Jul,Lucknow,Uttar Pradesh,Monsoon,187,Moderate,71,50,30,PM2.5
+2024,Aug,Lucknow,Uttar Pradesh,Monsoon,182,Moderate,71,50,24,PM2.5
+2024,Sep,Lucknow,Uttar Pradesh,Autumn,258,Poor,71,50,26,PM2.5
+2024,Oct,Lucknow,Uttar Pradesh,Autumn,266,Poor,71,50,28,PM2.5
+2024,Nov,Lucknow,Uttar Pradesh,Autumn,275,Poor,71,50,30,PM2.5
+2024,Dec,Lucknow,Uttar Pradesh,Winter,319,Very Poor,84,50,24,PM2.5
+2025,Jan,Delhi,NCR,Winter,324,Very Poor,91,54,29,PM2.5
+2025,Feb,Delhi,NCR,Winter,333,Very Poor,91,54,31,PM2.5
+2025,Mar,Delhi,NCR,Summer,282,Poor,78,62,33,PM2.5
+2025,Apr,Delhi,NCR,Summer,280,Poor,78,62,27,PM2.5
+2025,May,Delhi,NCR,Summer,272,Poor,78,62,29,PM2.5
+2025,Jun,Delhi,NCR,Monsoon,207,Poor,78,54,31,PM2.5
+2025,Jul,Delhi,NCR,Monsoon,202,Poor,78,54,33,PM2.5
+2025,Aug,Delhi,NCR,Monsoon,204,Poor,78,54,27,PM2.5
+2025,Sep,Delhi,NCR,Autumn,286,Poor,78,54,29,PM2.5
+2025,Oct,Delhi,NCR,Autumn,295,Poor,78,54,31,PM2.5
+2025,Nov,Delhi,NCR,Autumn,300,Poor,78,54,33,PM2.5
+2025,Dec,Delhi,NCR,Winter,336,Very Poor,91,54,27,PM2.5
+2025,Jan,Mumbai,Maharashtra,Winter,211,Poor,61,63,23,PM10
+2025,Feb,Mumbai,Maharashtra,Winter,220,Poor,61,63,25,PM10
+2025,Mar,Mumbai,Maharashtra,Summer,169,Moderate,48,71,27,PM10
+2025,Apr,Mumbai,Maharashtra,Summer,167,Moderate,48,71,21,PM10
+2025,May,Mumbai,Maharashtra,Summer,159,Moderate,48,71,23,PM10
+2025,Jun,Mumbai,Maharashtra,Monsoon,94,Satisfactory,48,63,25,PM10
+2025,Jul,Mumbai,Maharashtra,Monsoon,89,Satisfactory,48,63,27,PM10
+2025,Aug,Mumbai,Maharashtra,Monsoon,91,Satisfactory,48,63,21,PM10
+2025,Sep,Mumbai,Maharashtra,Autumn,173,Moderate,48,63,23,PM10
+2025,Oct,Mumbai,Maharashtra,Autumn,182,Moderate,48,63,25,PM10
+2025,Nov,Mumbai,Maharashtra,Autumn,187,Moderate,48,63,27,PM10
+2025,Dec,Mumbai,Maharashtra,Winter,223,Poor,61,63,21,PM10
+2025,Jan,Bengaluru,Karnataka,Winter,167,Moderate,49,45,28,PM10
+2025,Feb,Bengaluru,Karnataka,Winter,176,Moderate,49,45,30,PM10
+2025,Mar,Bengaluru,Karnataka,Summer,125,Moderate,36,53,32,PM10
+2025,Apr,Bengaluru,Karnataka,Summer,123,Moderate,36,53,26,PM10
+2025,May,Bengaluru,Karnataka,Summer,115,Moderate,36,53,28,PM10
+2025,Jun,Bengaluru,Karnataka,Monsoon,50,Good,36,45,30,PM10
+2025,Jul,Bengaluru,Karnataka,Monsoon,45,Good,36,45,32,PM10
+2025,Aug,Bengaluru,Karnataka,Monsoon,47,Good,36,45,26,PM10
+2025,Sep,Bengaluru,Karnataka,Autumn,129,Moderate,36,45,28,PM10
+2025,Oct,Bengaluru,Karnataka,Autumn,138,Moderate,36,45,30,PM10
+2025,Nov,Bengaluru,Karnataka,Autumn,143,Moderate,36,45,32,PM10
+2025,Dec,Bengaluru,Karnataka,Winter,179,Moderate,49,45,26,PM10
+2025,Jan,Kolkata,West Bengal,Winter,255,Poor,71,52,31,PM2.5
+2025,Feb,Kolkata,West Bengal,Winter,264,Poor,71,52,33,PM2.5
+2025,Mar,Kolkata,West Bengal,Summer,213,Poor,58,60,35,PM2.5
+2025,Apr,Kolkata,West Bengal,Summer,211,Poor,58,60,29,PM2.5
+2025,May,Kolkata,West Bengal,Summer,203,Poor,58,60,31,PM2.5
+2025,Jun,Kolkata,West Bengal,Monsoon,138,Moderate,58,52,33,PM2.5
+2025,Jul,Kolkata,West Bengal,Monsoon,133,Moderate,58,52,35,PM2.5
+2025,Aug,Kolkata,West Bengal,Monsoon,135,Moderate,58,52,29,PM2.5
+2025,Sep,Kolkata,West Bengal,Autumn,217,Poor,58,52,31,PM2.5
+2025,Oct,Kolkata,West Bengal,Autumn,226,Poor,58,52,33,PM2.5
+2025,Nov,Kolkata,West Bengal,Autumn,231,Poor,58,52,35,PM2.5
+2025,Dec,Kolkata,West Bengal,Winter,267,Poor,71,52,29,PM2.5
+2025,Jan,Lucknow,Uttar Pradesh,Winter,301,Very Poor,84,50,26,PM2.5
+2025,Feb,Lucknow,Uttar Pradesh,Winter,310,Very Poor,84,50,28,PM2.5
+2025,Mar,Lucknow,Uttar Pradesh,Summer,259,Poor,71,58,30,PM2.5
+2025,Apr,Lucknow,Uttar Pradesh,Summer,257,Poor,71,58,24,PM2.5
+2025,May,Lucknow,Uttar Pradesh,Summer,249,Poor,71,58,26,PM2.5
+2025,Jun,Lucknow,Uttar Pradesh,Monsoon,184,Moderate,71,50,28,PM2.5
+2025,Jul,Lucknow,Uttar Pradesh,Monsoon,179,Moderate,71,50,30,PM2.5
+2025,Aug,Lucknow,Uttar Pradesh,Monsoon,181,Moderate,71,50,24,PM2.5
+2025,Sep,Lucknow,Uttar Pradesh,Autumn,263,Poor,71,50,26,PM2.5
+2025,Oct,Lucknow,Uttar Pradesh,Autumn,272,Poor,71,50,28,PM2.5
+2025,Nov,Lucknow,Uttar Pradesh,Autumn,277,Poor,71,50,30,PM2.5
+2025,Dec,Lucknow,Uttar Pradesh,Winter,313,Very Poor,84,50,24,PM2.5
